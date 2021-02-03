@@ -1,0 +1,2 @@
+# How to Improve the SAS
+Once the SAS is at a stable release, some comments on how to improve current processes as well as functions will be provided. Of course the direction of development shall go in the way of Dr. Dietrich or whoever else is an "owner" of this, but some insight from the architects of the project may be of use. 
