@@ -1,0 +1,6 @@
+# Architecure
+
+# Programming Languages
+As you may see, there is heavy Python emphasis for this project. That is because of the rapid development speed potential of Python, along with the fact that GNU Radio generates its flowgraphs into either C++ or Python. While a C++ implementation of certain parts of this code may prove much more efficient, with graduation deadlines as constraints, Python was selected. 
+### CORENET-to-SAS
+In the architecture of this SAS, one may describe CORENET/Wireless@VT as a user of the SAS. In this scenario, CORENET must communicate with the SAS in order to register and utilize its nodes in Kelly Hall. For this reason, there is a folder of Python code that is to be executed from the perspective of a client to the SAS. Currently named 'socket_to_sas.py', this script creates a socket connection to the SAS, but also commands the USRPs. This script relies on other Python files for object definitions and UHD library functionality, but it is important to note that this is all a client with an interface to the SAS, as well as multiple interfaces to you as a user, to ask the SAS to turn on your nodes and such. The SAS shall also provide a webapp which may interface with this client-sided set of scripts, so that you as a SAS user may either use the interfaces created in these scripts, or you may use the SAS web interface. 
