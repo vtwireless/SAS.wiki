@@ -4,7 +4,7 @@ CORENET is a server which enables use of USRPs that are located in Kelly Hall. S
 ## Architecture
 [[images/SAS-CBSD Interfaces.png]]
 
-_****Image from [WinnFourum Doc Page 5](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)****_
+_****Image from [WinnForum Doc Page 5](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)****_
 
 In this current SAS-CORENET project, CORENET is acting as the Domain Proxy interfacing all of the CBSDs/Nodes in Kelly Hall. Only 1 socket connection is made to the SAS. However, multiple instances of the `socket_to_sas.py` script may be used to create a socket per each node should a DP-less architecture be desired.
 
