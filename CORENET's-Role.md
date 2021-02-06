@@ -2,11 +2,14 @@
 CORENET is a server which enables use of USRPs that are located in Kelly Hall. Since CORENET has real radios that can register in the SAS, code has been written to interface the nodes with the SAS. The main Python script is `socket_to_sas.py`.
 
 ## Architecture
+[[images/SAS-CBSD Interfaces.png]]
 
-[image source - Page 5](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)
+_****Image from [WinnFourum Doc Page 5](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)****_
 
-## Design
-Beginning with GNU Radio Companion, a Python script was generated to create a TX USRP. From there, code was written to modify/wrap that generated script in order to create an interface to the SAS.
+In this current SAS-CORENET project, CORENET is acting as the Domain Proxy interfacing all of the CBSDs/Nodes in Kelly Hall. Only 1 socket connection is made to the SAS. However, multiple instances of the `socket_to_sas.py` script may be used to create a socket per each node should a DP-less architecture be desired.
+
+## Program Design
+Beginning with GNU Radio Companion, TX and RX Python scripts were generated. From the generated files, the rest of this code wrapped it with the socket functionality and interfaces (user input / simulation file).
 
 ### GNU Radio Flowgraphs
 #### TX
