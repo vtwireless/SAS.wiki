@@ -1,6 +1,10 @@
 # CORENET
 CORENET is a server which enables use of USRPs that are located in Kelly Hall. Since CORENET has real radios that can register in the SAS, code has been written to interface the nodes with the SAS. The main Python script is `socket_to_sas.py`.
 
+## Architecture
+
+[image source - Page 5](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)
+
 ## Design
 Beginning with GNU Radio Companion, a Python script was generated to create a TX USRP. From there, code was written to modify/wrap that generated script in order to create an interface to the SAS.
 
