@@ -4,3 +4,4 @@ This Spectrum Access System (SAS) is the byproduct of the requirements for gradu
 
 ### Sources
  - [Spectrum Access System (SAS) - Citizens Broadband Radio Service Device (CBSD) Interface Technical Specification](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)
+ - [Signaling Protocols and Procedures for Citizens Broadband Radio Service (CBRS)](https://winnf.memberclicks.net/assets/CBRS/WINNF-SSC-0002.pdf)
