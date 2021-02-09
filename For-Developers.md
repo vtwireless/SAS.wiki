@@ -8,10 +8,10 @@ In the architecture of this SAS, one may describe CORENET/Wireless@VT as a user 
 # Documentation
 
 ## READ_ME.md
-Since we are creating this elaborate Wiki, we can leave the READ_ME.md for installation and simple execution instructions only. This wiki actually has it's own repo that anyone can pull.
+Since we are creating this elaborate Wiki, we can leave the READ_ME.md for installation and simple execution instructions only. This wiki actually has it's own repository that anyone can pull.
 
 ## The Wiki
 It is expected that thorough documentation and references will be included in this wiki. This enables the SAS project to be easily picked up by future developers for faster development.
 
 #### Adding Images to the Wiki
-While it is easier to add text to the wiki from github.com, it seems difficult to add images via the website. To easily add images, please clone this wiki repository. Once it is cloned, there should be an `images/` folder that is otherwise invisible from the website. In here images may be added to be used in any wiki page. Find any image on any page of the wiki to see how the image is added the text.
+While it is easier to add text to the wiki from github.com, it seems difficult to add images via the website. To easily add images, please clone this wiki repository. Once it is cloned, there should be an `images/` folder that is otherwise invisible from the website. In here images may be added to be used in any wiki page. There is also an images folder in the SAS group Google Drive where copies of images sit for easier sharing between developers and others related to the project with figures worth sharing. Find any image on any page of the wiki to see how the image is added the text. It should only take double square brackets with a path to the image, relative to the wiki repository.
