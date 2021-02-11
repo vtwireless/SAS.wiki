@@ -10,3 +10,4 @@ In order to operate USRPs on the SAS, instances of Nodes in `socket_to_sas.py`. 
 ### Sources
  - [[1] Spectrum Access System (SAS) - Citizens Broadband Radio Service Device (CBSD) Interface Technical Specification](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf)
  - [[2] Signaling Protocols and Procedures for Citizens Broadband Radio Service (CBRS)](https://winnf.memberclicks.net/assets/CBRS/WINNF-SSC-0002.pdf)
+ - [[3] FCC Part 96 for CBSDs](https://transition.fcc.gov/oet/ea/presentations/files/oct18/4.4-Part-96-CC.PDF)
