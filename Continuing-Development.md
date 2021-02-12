@@ -13,5 +13,8 @@ Section 8.2 of [1] outlines the need for TLS mutual authentication for the SAS a
 #### Unsuccessful Operation 
 Section 8.3.2 of [1] mentions the suggested behavior of a CBSD when it receives a "REG_PENDING" response from the SAS after a Registration Response. A persistence in sending Registration Requests has not been implemented and may prove useful.
 
+#### Unsuccessful Grant Request
+In the event that a Grant response does not indicate a fulfilled grant request, the SAS my provide a new set of operation parameters (operationParams). As of SASv1.0, these parameters are printed out and no further action is taken. The WinnForum suggests that the CBSD "decide" if the new operation parameters are sufficient for the node's request, and if so, send a new Grant Request with the new parameters.
+
 ### References
 [[1] WinnForum Technical Specifications](https://winnf.memberclicks.net/assets/CBRS/WINNF-TS-0016.pdf) 
