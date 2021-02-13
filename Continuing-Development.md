@@ -7,8 +7,11 @@ Some aspects of the WinnForum Technical Specifications were not utilized in this
 #### SAS Discovery Procedure
 Section 8.1 of [1] mentions how the SAS server is publicly listed on DNS servers. The WinnForum appears to suggest to have a URL in which the SAS server may be publicly reached. Placing the SAS Server on a public server, that is reachable without remote logging into the VT/CORENET sever, would be an advancement in providing an "open-source" SAS.
 
-#### SAS - CORENET Authentication
-Section 8.2 of [1] outlines the need for TLS mutual authentication for the SAS and CBSDs/Domain Proxies. This is an opportunity for further development.
+#### SAS - CORENET Authentication & Message Transport
+Section 8.2 of [1] outlines the need for TLS mutual authentication for the SAS and CBSDs/Domain Proxies. This is an opportunity for further development. SASv1.0 simply utilizes a direct socket connection for SAS-CORENET message transport. Section 9.2 of [1] mentions an HTTPS implementation for SAS-CBSD message transportation. An example POST is shown with the URL/resource path syntax included.
+
+#### CPI Information in CBSD Registration
+Section 9.3 of [1] mentions the use of digital signatures. The CPI objects are already created, however not yet implemented.
 
 #### Unsuccessful Operation 
 Section 8.3.2 of [1] mentions the suggested behavior of a CBSD when it receives a "REG_PENDING" response from the SAS after a Registration Response. A persistence in sending Registration Requests has not been implemented and may prove useful.
