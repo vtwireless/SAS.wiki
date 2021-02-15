@@ -1,6 +1,18 @@
 # How to Improve the SAS
 Once the SAS is at a stable release, some comments on how to improve current processes as well as functions will be provided. Of course the direction of development shall go in the way of Dr. Dietrich or whoever else is an "owner" of this, but some insight from the architects of the project may be of use.
 
+## USRP Specifications
+
+#### Data Validation
+The CORENET client to the SAS provides some level of user entered data validation. It ensures that to some degree, the user input (via terminal or simulation file) is not invalid. In order for this client to be even better, there must be great effort towards calibrating the USRPs and taking note of the daughter-board on each node and considering their capabilities. For example (these are fictitious example numbers), some daughter-boards may allow TX up to 10GHz while others may be up to 2200MHz. The client code should seek out these limitations and apply them as users attempt to create nodes and/or alter the operating parameters. Information on limitations may be found by using `uhd_usrp_probe --args="<usrp_ip_address>"`.
+
+#### USRP Calibration
+The USRPs are not calibrated, meaning different nodes may report different dB values when they should all agree in certain instances. It would be extremely beneficial if a developer created a calibration script that would:
+* Turn on a RF Generator with known output power, and feed the output directly into a USRP.
+* Provide the USRP with the calibration parameters and have it calibrate to the known source.
+  * USRPs must be calibrated _per frequency_, so the generator and USRP must sweep to calibrate completely. 
+
+
 ## WinnForum Specifications
 Some aspects of the WinnForum Technical Specifications were not utilized in this creation of SASv1.0 [1].
 
